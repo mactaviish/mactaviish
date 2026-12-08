@@ -10,7 +10,9 @@
 
 <br>
 
-<img align="right" width="320" alt="Grogu" src="grogu.gif">
+<div align="center">
+  <img width="300" alt="Grogu" src="grogu.gif">
+</div>
 
 ### 👨‍💻 About me
 
@@ -31,21 +33,13 @@
   <img alt="Jenkins" title="Jenkins" height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jenkins/jenkins-original.svg">
 </p>
 
-<br clear="both">
 
 ### 📊 GitHub activity
 
 <div align="center">
-  <a href="https://github.com/mactaviish">
-    <img height="180" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=mactaviish&show_icons=true&include_all_commits=true&theme=gotham&hide_border=true">
-    <img height="180" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mactaviish&layout=compact&langs_count=7&theme=gotham&hide_border=true">
-  </a>
-</div>
-
-<div align="center">
-  <a href="https://github.com/mactaviish">
-    <img width="100%" alt="Activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=mactaviish&theme=gotham&hide_border=true">
-  </a>
+  <img width="32%" alt="GitHub stats" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=mactaviish&theme=github_dark">
+  <img width="32%" alt="Top languages by repository" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=mactaviish&theme=github_dark">
+  <img width="32%" alt="Top languages by commit" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=mactaviish&theme=github_dark">
 </div>
 
 <div align="center">
